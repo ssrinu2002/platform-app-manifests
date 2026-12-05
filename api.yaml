@@ -4,7 +4,7 @@ metadata:
   name: transaction-api
   namespace: brokerage-gitops
 spec:
-  replicas: 2
+  replicas: 4
   selector:
     matchLabels:
       app: transaction-api
